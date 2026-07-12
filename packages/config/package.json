@@ -1,0 +1,17 @@
+{
+  "name": "@deskforge/config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig.base.json": "./tsconfig.base.json",
+    "./eslint": "./eslint.config.base.mjs"
+  },
+  "files": [
+    "tsconfig.base.json",
+    "eslint.config.base.mjs"
+  ],
+  "scripts": {
+    "lint": "eslint ."
+  }
+}

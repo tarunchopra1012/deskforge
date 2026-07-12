@@ -1,0 +1,14 @@
+packages:
+  - "apps/*"
+  - "services/*"
+  - "packages/*"
+
+# These packages ship native build scripts we don't need for the foundation
+# skeleton (Next image optimization / native ESLint resolver). Never build them
+# so `pnpm install` stays non-interactive and does not compile native binaries.
+neverBuiltDependencies:
+  - sharp
+  - unrs-resolver
+allowBuilds:
+  sharp: set this to true or false
+  unrs-resolver: set this to true or false

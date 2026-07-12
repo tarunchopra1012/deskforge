@@ -1,1 +1,30 @@
 docs/
+.cursor
+
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+.next/
+out/
+
+# turbo
+.turbo/
+
+# test coverage
+coverage/
+
+# typescript incremental build info
+*.tsbuildinfo
+
+# next.js generated types
+apps/web/next-env.d.ts
+
+# logs
+*.log
+
+# env files
+.env
+.env.local
+.env.*.local
