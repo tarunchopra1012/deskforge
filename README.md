@@ -6,9 +6,6 @@ customers submit requests, and an AI layer suggests knowledge-base articles for
 incoming tickets. Tenants are isolated at the PostgreSQL schema level — one
 application, one database, N schemas.
 
-> **Status:** Phase 0 — foundation skeleton only. No business logic, database code,
-> or auth yet. See [`docs/roadmap.md`](docs/roadmap.md) for the full build plan.
-
 ## Monorepo layout
 
 ```
